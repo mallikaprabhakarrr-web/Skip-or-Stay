@@ -6,7 +6,7 @@ All of the code is in one file, `skip_or_stay.py`.
 ## How to run
 1. `pip install -r requirements.txt`
 2. Put these in `data/raw/`:
-   - your `Streaming_History_Audio_*.json` files (Spotify Extended Streaming History; leave out the Video files)
+   - your `Streaming_History_Audio_*.json`
    - the Kaggle "Spotify Tracks Dataset" CSV, saved as `kaggle_tracks.csv`
 3. `python skip_or_stay.py`
 
