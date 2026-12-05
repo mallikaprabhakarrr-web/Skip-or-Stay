@@ -1,0 +1,4 @@
+data/raw/
+warehouse.db
+outputs/
+__pycache__/
